@@ -171,29 +171,29 @@ importers:
         version: 1.0.1
     devDependencies:
       '@electron-forge/cli':
-        specifier: ^8.0.1
-        version: 8.0.1
+        specifier: ^8.1.1
+        version: 8.1.1
       '@electron-forge/maker-dmg':
-        specifier: ^8.0.1
-        version: 8.0.1
+        specifier: ^8.1.1
+        version: 8.1.1
       '@electron-forge/maker-snap':
-        specifier: ^8.0.1
-        version: 8.0.1
+        specifier: ^8.1.1
+        version: 8.1.1
       '@electron-forge/maker-squirrel':
-        specifier: ^8.0.1
-        version: 8.0.1
+        specifier: ^8.1.1
+        version: 8.1.1
       '@electron-forge/plugin-auto-unpack-natives':
-        specifier: ^8.0.1
-        version: 8.0.1
+        specifier: ^8.1.1
+        version: 8.1.1
       '@electron-forge/plugin-fuses':
-        specifier: ^8.0.1
-        version: 8.0.1(@electron/fuses@2.1.3)
+        specifier: ^8.1.1
+        version: 8.1.1(@electron/fuses@2.1.3)
       '@electron/fuses':
         specifier: ^2.1.3
         version: 2.1.3
       electron:
-        specifier: 45.6.0
-        version: 45.6.0
+        specifier: 45.7.0
+        version: 45.7.0
 
 packages:
 
@@ -201,63 +201,63 @@ packages:
     resolution: {integrity: sha512-cUD0PT0YX+rImRhfn7BfMRduP/tX/Zqt/N0dHlAyn2RlcJssCb5KsCJkhln61eh9vuJDkH8wKn3L8zJzzWXPFg==}
     engines: {node: '>=18'}
 
-  '@electron-forge/cli@8.0.1':
-    resolution: {integrity: sha512-zbkmgt7vtL8OBY7YDwVizhCfAHJLpmQtA35iOKGWPpLWRZbGADVyIUZz3QZrbc2V81/BkrBerURIBXdd/fnyhQ==}
+  '@electron-forge/cli@8.1.1':
+    resolution: {integrity: sha512-IG74R9oQo7UYJUo7ie37k+ghv7dDYQGTIgsTFhyI8QaRA+afe2uatyivnET7+QDbUzvAFjVQZkH/luelxJQwcA==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
 
-  '@electron-forge/core-utils@8.0.1':
-    resolution: {integrity: sha512-lSPxwPt4Yum64NFzCLmE3E4TKtYWp63y5NguMYmm3VDOxIiGfw7kbcBcEvzHly3avbZDACeZfvpjF8SuKoUcMQ==}
+  '@electron-forge/core-utils@8.1.1':
+    resolution: {integrity: sha512-JM+lIrEtiihtUfG5tLYOsxdBGmIublyhDYFibMHGzRMVtNuUZTt29hqO+rWtmpddIbRPjlhFF77zYuxvwYhQ9g==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/core@8.0.1':
-    resolution: {integrity: sha512-8K46Qf6bd+VCUv5XZlKT/ippvSzHWRgEDTGc9SNXbf92N1mZ1kNk/qHscImOxpNR06KTXSNVzV4dJtUCbv4bRQ==}
+  '@electron-forge/core@8.1.1':
+    resolution: {integrity: sha512-wq94/a34T0IKCEKa7m7OhXEppSOMjYvcVUjaMOe6a2plMCW9A3x9awJ1GZRGJ7YytQi1VEEJ1mVwfrRT1kRbJg==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/maker-base@8.0.1':
-    resolution: {integrity: sha512-DNuGxgICA8RisFlq1zfu1jUAPGsB/8DDM0pJd/iWlpMYtgDvJS4jc/QZVfnMDQopWIVlFaiYwsLzPApqkA9j1g==}
+  '@electron-forge/maker-base@8.1.1':
+    resolution: {integrity: sha512-ZrHtg+KHq7PxZgEkB32vO4yATN2QogOYS8Ii3SrRAmW97b+WNoOWCJINF7FrmF+64F4W2HDYrjg7ezEzcGyC8g==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/maker-dmg@8.0.1':
-    resolution: {integrity: sha512-/FtNihspOpY+SKzyUClCsSgc+W4BJdHttA+eZh7mMs6DFNjJzO8xgJwOjLuHi1oVahrpRsw8UVRejs1wrk7YBw==}
+  '@electron-forge/maker-dmg@8.1.1':
+    resolution: {integrity: sha512-hURMzR5gQR30xUKvU/yvMx8t/OFTfjY1vzlyaRph5mGAJfPf3ntiSqcnUXUGOpilFDiBh3CtkDi77M8svHxDfw==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/maker-snap@8.0.1':
-    resolution: {integrity: sha512-S0rbtJEDvscUC7GeeDfRX0QYsW/7JyyjX7Cv5XKT5/sXxa4AGUbFcZjj1KeUmHCMjMVz+X88IZlrjjzK6uRRew==}
+  '@electron-forge/maker-snap@8.1.1':
+    resolution: {integrity: sha512-jZU1TeUjtACEl7HBpDqAAJ9aiI9l2t8wCUpbJ6St4ZBib2epcRr7vhtNmYg3JJENGMDCB92wuLqICGXQkNka+g==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/maker-squirrel@8.0.1':
-    resolution: {integrity: sha512-V6QrJvvmX2xbITXP1+/bXYe2hkMM7BYnQ8vzVHDOca2P6pn68MZsCSewqm8wiBIBSEeYuRhrztvV8aMlJ5n5Mg==}
+  '@electron-forge/maker-squirrel@8.1.1':
+    resolution: {integrity: sha512-iJ0JUoo5MKm6ixZoPLPInSBTJIMKKW1ww4Rptz1IVU6DcL12jIKpNfdbzJI1uBoqJOaxqOjVuJmYM8CwcRMBwQ==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/multi-logger@8.0.1':
-    resolution: {integrity: sha512-cgYcETMtlkcYiMC8YcaaW8jFDmVZ6mbNBL0Yi0ekjoOjcBecJS/uy7+9GvM9DWq3Ie5YCfe4+AWuVR3HF56/sQ==}
+  '@electron-forge/multi-logger@8.1.1':
+    resolution: {integrity: sha512-KYIOc1ttXBKVuK0xDk4dkFOseGs/VFyXvocBtxYhiXrDTMWlSgsmIR7+zcLNczp5GTqKNu/AJqgxC3lTYHUk7A==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/plugin-auto-unpack-natives@8.0.1':
-    resolution: {integrity: sha512-ZdODnSqdwkkk8anu/lMDxuIJwCvKA+OaRuOesFbCTdgdRObMv1NsYZ4BpfTZLIGzs4kaG2hb/fnK3p1xYVbETg==}
+  '@electron-forge/plugin-auto-unpack-natives@8.1.1':
+    resolution: {integrity: sha512-DPWRlTXoo82r7omnj89oLh5HBAEAmv7FAQfFhGU+Fn+nqdU5IhTZensoNQYfd4UX3XtmX9aeE8RElPek0VsErQ==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/plugin-base@8.0.1':
-    resolution: {integrity: sha512-lN0ZQyRmMNC/m/XV+Pc7mb/YnLlmSGzWb46McZrk5/vwDyS6t4ZqyA9LDpKs21chjEoQS7q7PLNDRuyh4Lb6KQ==}
+  '@electron-forge/plugin-base@8.1.1':
+    resolution: {integrity: sha512-Nap42DzI4XrlcJY+W84yxi1Gp0/nn3Rh6iDn2nvejnn3/KVMLixxDCOcDaoOoV+Lm6ZwPB6mWYYnCTqgVEkTEg==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/plugin-fuses@8.0.1':
-    resolution: {integrity: sha512-H1mbQgRfyWkudz4nsDWVOXK15DodVYIKNXGmR+OZJhSBQTirLWlPYqG+JR3OnnDtdSklb/nsllogh2SGt151VA==}
+  '@electron-forge/plugin-fuses@8.1.1':
+    resolution: {integrity: sha512-cOsNmSOJlWzmO1hXlYNKs3LQ/3/ytJ/fBSOCvPInwXNr9XOwssQbkB0idqjIxyWGuxyT/xTkX9X+orcj0T+9rw==}
     engines: {node: '>= 22.13.0'}
     peerDependencies:
       '@electron/fuses': ^2.1.3
 
-  '@electron-forge/publisher-base@8.0.1':
-    resolution: {integrity: sha512-b+Rm5/RAyVRYRWzFgtsh2LDjuqYDZAUVnm/3LjvwNOmt2lM/ET0nUENdlGPsvjEf55SwRAlgRiKXxYKApeaT8Q==}
+  '@electron-forge/publisher-base@8.1.1':
+    resolution: {integrity: sha512-Cr+JCjXJ5p9K54II8YWXfbR1v+p2LxANi31yjFCLvr28+qgZDVUhS8fHG3XHb0G2JwWKMDpbcjE71LM1I0qjKg==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/shared-types@8.0.1':
-    resolution: {integrity: sha512-ErJ5an0HQnJhT3YkwbuogH+9YVi8icM7j2Lg1lkVaLjGa2JzKHCspMQ8rr2dUtPl6MSxhAWo6pAvRR9+b3nbbg==}
+  '@electron-forge/shared-types@8.1.1':
+    resolution: {integrity: sha512-hvE1fERMASPZMXxKLrlcMFj+QVYqWsHkN6lPgZ1ZPv998wFIoMstzFmMVxR6NYQ1kJVoNWbdkD6Y+0pRiPEQwg==}
     engines: {node: '>= 22.13.0'}
 
-  '@electron-forge/tracer@8.0.1':
-    resolution: {integrity: sha512-vaUAFyD0QHlD90QdzW4hZh3oKCiTiPGmlWxvr3yBEgFFQr2iNw9t8l/dt0UrfbRMHnW9sGaoe6GzPGEpHbvImQ==}
+  '@electron-forge/tracer@8.1.1':
+    resolution: {integrity: sha512-uebeCms1p6XcO+fDybJv1TVZTZuxfPTQTQjc6BiMPLlfZSysU7hGJ+XZJ3GDnii11nKi9NhsPUp/ceDEE4uF+Q==}
     engines: {node: '>= 22.13.0'}
 
   '@electron-internal/extract-zip@1.0.5':
@@ -531,8 +531,8 @@ packages:
     resolution: {integrity: sha512-j9ETcBGJaXxAY/b6UBpR7LZfjdU4BAO+yvr4ifqHEdyuc3UNCy91PDGkWKY5UQ4coHNYfnwFggrqD6QPeFGAlg==}
     engines: {node: '>=8.0.0'}
 
-  electron@45.6.0:
-    resolution: {integrity: sha512-VdYIieKa8Ym/xH5PSaxguULWw1UA8MI9/EJO3h7H/JkUMNKAPhHoeEj4E/qEleexDBADoyhLcvpJ/KKdZ0LBBg==}
+  electron@45.7.0:
+    resolution: {integrity: sha512-NLIUxheb2Q0rw7f046PrNmL/ZcS16PVq3baFNS2qBkfnvB6W2KQc6vYxaUlbmWHHlQI7zagLGajCxzaXRwCxxw==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -666,6 +666,7 @@ packages:
   image-size@0.7.5:
     resolution: {integrity: sha512-Hiyv+mXHfFEP7LzUL/llg9RwFxxY+o9N3JVLIeG5E7iFIFAalxvRU9UZthBdYDEVnzHMgjnKJPPpay5BWf1g9g==}
     engines: {node: '>=6.9.0'}
+    deprecated: Please migrate to image-size@2.x
     hasBin: true
 
   imul@1.0.1:
@@ -1181,11 +1182,11 @@ snapshots:
       ansi-styles: 6.2.3
       is-fullwidth-code-point: 5.1.0
 
-  '@electron-forge/cli@8.0.1':
+  '@electron-forge/cli@8.1.1':
     dependencies:
-      '@electron-forge/core': 8.0.1
-      '@electron-forge/core-utils': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/core': 8.1.1
+      '@electron-forge/core-utils': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
       '@electron/get': 5.1.0
       commander: 11.1.0
       debug: 4.4.3
@@ -1198,26 +1199,30 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@electron-forge/core-utils@8.0.1':
+  '@electron-forge/core-utils@8.1.1':
     dependencies:
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/shared-types': 8.1.1
       '@electron/rebuild': 4.2.1
       '@malept/cross-spawn-promise': 2.0.0
       debug: 4.4.3
       graceful-fs: 4.2.11
       semver: 7.8.5
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/core@8.0.1':
+  '@electron-forge/core@8.1.1':
     dependencies:
-      '@electron-forge/core-utils': 8.0.1
-      '@electron-forge/maker-base': 8.0.1
-      '@electron-forge/multi-logger': 8.0.1
-      '@electron-forge/plugin-base': 8.0.1
-      '@electron-forge/publisher-base': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
-      '@electron-forge/tracer': 8.0.1
+      '@electron-forge/core-utils': 8.1.1
+      '@electron-forge/maker-base': 8.1.1
+      '@electron-forge/multi-logger': 8.1.1
+      '@electron-forge/plugin-base': 8.1.1
+      '@electron-forge/publisher-base': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
+      '@electron-forge/tracer': 8.1.1
       '@electron/get': 5.1.0
       '@electron/packager': 20.3.0
       debug: 4.4.3
@@ -1232,42 +1237,58 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@electron-forge/maker-base@8.0.1':
+  '@electron-forge/maker-base@8.1.1':
     dependencies:
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/shared-types': 8.1.1
       which: 6.0.1
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/maker-dmg@8.0.1':
+  '@electron-forge/maker-dmg@8.1.1':
     dependencies:
-      '@electron-forge/maker-base': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/maker-base': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
     optionalDependencies:
       electron-installer-dmg: 5.0.1
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/maker-snap@8.0.1':
+  '@electron-forge/maker-snap@8.1.1':
     dependencies:
-      '@electron-forge/maker-base': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/maker-base': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
     optionalDependencies:
       electron-installer-snap: 5.2.0
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/maker-squirrel@8.0.1':
+  '@electron-forge/maker-squirrel@8.1.1':
     dependencies:
-      '@electron-forge/core-utils': 8.0.1
-      '@electron-forge/maker-base': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/core-utils': 8.1.1
+      '@electron-forge/maker-base': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
     optionalDependencies:
       electron-winstaller: 5.4.4
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/multi-logger@8.0.1':
+  '@electron-forge/multi-logger@8.1.1':
     dependencies:
       debug: 4.4.3
       ink: 7.1.1(react@19.3.1)
@@ -1281,43 +1302,64 @@ snapshots:
       - supports-color
       - utf-8-validate
 
-  '@electron-forge/plugin-auto-unpack-natives@8.0.1':
+  '@electron-forge/plugin-auto-unpack-natives@8.1.1':
     dependencies:
-      '@electron-forge/plugin-base': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/plugin-base': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/plugin-base@8.0.1':
+  '@electron-forge/plugin-base@8.1.1':
     dependencies:
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/shared-types': 8.1.1
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/plugin-fuses@8.0.1(@electron/fuses@2.1.3)':
+  '@electron-forge/plugin-fuses@8.1.1(@electron/fuses@2.1.3)':
     dependencies:
-      '@electron-forge/plugin-base': 8.0.1
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/plugin-base': 8.1.1
+      '@electron-forge/shared-types': 8.1.1
       '@electron/fuses': 2.1.3
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/publisher-base@8.0.1':
+  '@electron-forge/publisher-base@8.1.1':
     dependencies:
-      '@electron-forge/shared-types': 8.0.1
+      '@electron-forge/shared-types': 8.1.1
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/shared-types@8.0.1':
+  '@electron-forge/shared-types@8.1.1':
     dependencies:
-      '@electron-forge/tracer': 8.0.1
+      '@electron-forge/multi-logger': 8.1.1
+      '@electron-forge/tracer': 8.1.1
       '@electron/packager': 20.3.0
       '@electron/rebuild': 4.2.1
       listr2: 11.4.0
     transitivePeerDependencies:
+      - '@types/react'
+      - bufferutil
+      - react-devtools-core
       - supports-color
+      - utf-8-validate
 
-  '@electron-forge/tracer@8.0.1':
+  '@electron-forge/tracer@8.1.1':
     dependencies:
       chrome-trace-event: 1.0.4
 
@@ -1688,7 +1730,7 @@ snapshots:
       - supports-color
     optional: true
 
-  electron@45.6.0:
+  electron@45.7.0:
     dependencies:
       '@electron-internal/extract-zip': 1.0.5
       '@electron/get': 5.1.0
